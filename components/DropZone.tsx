@@ -76,10 +76,11 @@ export default function DropZone({ onImage }: DropZoneProps) {
       </div>
       <div className="text-center">
         <p className="text-white/60 text-sm font-medium">
-          Drop a screenshot here
+          <span className="hidden sm:inline">Drop a screenshot here</span>
+          <span className="sm:hidden">Tap to upload a screenshot</span>
         </p>
         <p className="text-white/30 text-xs mt-1">
-          or click to browse · PNG, JPG, WEBP
+          <span className="hidden sm:inline">or click to browse · </span>PNG, JPG, WEBP
         </p>
       </div>
       <input

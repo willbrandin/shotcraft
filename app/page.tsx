@@ -44,7 +44,7 @@ export default function Home() {
         </div>
 
         {/* Main canvas area */}
-        <div className="flex-1 flex flex-col items-center justify-center gap-4 sm:gap-6 p-4 sm:p-8 overflow-auto bg-[#0a0a0b]">
+        <div className="flex-1 flex flex-col items-center justify-center gap-4 sm:gap-6 p-4 pt-8 sm:p-8 overflow-auto bg-[#0a0a0b]">
           {state.image ? (
             <>
               <div className="max-w-4xl max-h-[55vh] sm:max-h-[70vh] overflow-auto rounded-xl">
@@ -65,7 +65,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => updateState({ image: null })}
-                  className="px-4 py-2.5 rounded-xl text-white/30 hover:text-white/60 text-sm transition-colors"
+                  className="px-4 py-2.5 rounded-xl text-white/40 hover:text-white/60 text-sm transition-colors md:bg-transparent bg-white/5 border border-white/10 md:border-0"
                 >
                   New
                 </button>
