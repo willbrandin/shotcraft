@@ -57,7 +57,7 @@ export default function DropZone({ onImage }: DropZoneProps) {
       onClick={onClick}
       className={`
         flex flex-col items-center justify-center gap-4
-        w-full max-w-lg mx-auto aspect-video
+        w-full max-w-lg mx-auto aspect-[4/3] sm:aspect-video
         rounded-2xl border-2 border-dashed cursor-pointer
         transition-all duration-200
         ${

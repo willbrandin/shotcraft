@@ -6,6 +6,7 @@ import GradientPicker from "./GradientPicker";
 interface ControlsProps {
   state: EditorState;
   onChange: (patch: Partial<EditorState>) => void;
+  mobile?: boolean;
 }
 
 function Slider({
@@ -48,9 +49,9 @@ function Slider({
   );
 }
 
-export default function Controls({ state, onChange }: ControlsProps) {
+export default function Controls({ state, onChange, mobile }: ControlsProps) {
   return (
-    <div className="w-72 shrink-0 p-5 space-y-6 overflow-y-auto border-r border-white/5 bg-[#141416]">
+    <div className={mobile ? "p-5 space-y-6" : "w-72 shrink-0 p-5 space-y-6 overflow-y-auto border-r border-white/5 bg-[#141416]"}>
       <GradientPicker
         selected={state.gradientIndex}
         customBg={state.customBg}
